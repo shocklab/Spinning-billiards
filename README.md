@@ -57,6 +57,12 @@ check_island_prediction.py   bouncing-ball island against the linear model
 analyse_arrival_angles.py    incidence-angle statistics at curved walls
 analyse_spin_ablation.py     wall-class ablation
 rerun_R_scan_hi.py           obstacle-radius scan at high statistics
+regenerate_v3_figures.py     Figs. 1-3 as printed: trajectories, lambda(alpha)
+                             and the stadium FTLE distributions (the last two
+                             read the master datasets)
+make_psos_figure_v3.py       Poincare section as printed (Fig. 8)
+plot_collision_rate_v3.py    total and curved-wall collision rates against the
+                             invariant-measure prediction (Fig. 15)
 ```
 
 ## Regenerating the data
@@ -65,6 +71,10 @@ rerun_R_scan_hi.py           obstacle-radius scan at high statistics
 precompute_data.py               baseline sweeps
 compute_spin_ablation.py         wall-class ablation kernels and arrival angles
 kac_return_times.py              invariant measure and Kac return times
+compute_collision_rates_curved.py  total and curved-wall collision rates
+compute_mechanism_diagnostics.py   perturbation growth over flat-wall runs and
+                                 its split into collision and flight factors
+                                 (Table I)
 hpc_polish/polish_task.py        the production campaign, one task per array
                                  element (written for SLURM)
 hpc_polish/fetch_and_aggregate.py  aggregates task output into the masters
