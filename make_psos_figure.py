@@ -1,7 +1,7 @@
 """Three-dimensional Poincare surface of section for the spinning stadium.
 
-Referee 1 (CHA26-AR-00869) is right that a 3D section in (s, v_par, u) is
-perfectly well defined even though no 2D invariant surface exists. Left panel:
+A 3D section in (s, v_par, u) is well defined even though no 2D invariant
+surface exists. Left panel:
 the section for the stadium at alpha = 0.5, several orbits started inside the
 predicted bouncing-ball island (solid torus around v_x = u = 0 over the flat
 sections) and a few chaotic orbits filling the sea around it. Right panel:

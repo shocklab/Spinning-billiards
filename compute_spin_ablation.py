@@ -1,16 +1,16 @@
 """Where does spin act? Ablate the spin coupling by wall type.
 
-Both referees for CHA26-AR-00869 argue that the Q = v_par - alpha*u mechanism
-cannot explain chaos suppression, because flat-wall collisions do not generate
-chaos (Bunimovich, Nonlinearity 31 (2018) R78). The paper's mechanism section
-attributes suppression to Q being conserved along runs of same-orientation
-(flat) walls.
+Flat-wall collisions generate no chaos at alpha = 0 (Bunimovich, Nonlinearity
+31 (2018) R78), so a suppression mechanism that acts along runs of
+same-orientation (flat) walls, such as the conservation of Q = v_par - alpha*u
+there, needs a direct test. This script asks at which walls the spin coupling
+has to act.
 
 Attributing Benettin log-stretch to individual collisions is ill-posed:
 stretching accrues along free flight, and growth seeded by a curved wall is
-realised on the segment after it. (See compute_wall_decomposition.py, whose
-'end' and 'start' conventions disagree by an order of magnitude -- that
-quantity should not be used to draw conclusions.)
+realised on the segment after it. (Crediting each segment's stretch to the
+collision that ends it or to the one that starts it gives results that differ
+by an order of magnitude.)
 
 This script instead runs a clean ablation. The collision law takes alpha_flat
 at flat walls and alpha_curved at curved walls:
@@ -27,12 +27,10 @@ the same energy shell, and lambda is comparable across them.
 Pre-registered decision rule (committed before looking at output):
 
   * If lambda_curved(alpha) tracks lambda_full(alpha) and lambda_flat(alpha)
-    stays near lambda(0), spin acts at the curved walls. The Q-on-flat-runs
-    mechanism is dead, and the referees are right.
-  * If lambda_flat(alpha) reproduces most of the suppression, the referees'
-    premise is wrong: flat-wall spin coupling matters even though flat walls
-    generate no chaos at alpha = 0. Q can be rehabilitated, and this is the
-    single most valuable figure in the revision.
+    stays near lambda(0), spin acts at the curved walls, and a mechanism
+    acting along flat-wall runs is ruled out.
+  * If lambda_flat(alpha) reproduces most of the suppression, flat-wall spin
+    coupling matters even though flat walls generate no chaos at alpha = 0.
   * If neither alone reproduces it but both together do, the suppression is
     cooperative and needs the arrival-angle analysis (theta at curved walls).
 

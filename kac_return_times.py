@@ -1,17 +1,10 @@
 """Kac's-lemma estimate of the accessible phase-space volume.
 
-Reviewer 2 (CHA26-AR-00869):
-
-    "the reduction of the arguments in Rev 17 to the chaotic phase space
-    fraction might not be correct. These arguments rest on Kac's lemma (for
-    iterative maps) that states that the mean return time to a compact set S in
-    phase space is given by the ratio of the accessible phase space volume to
-    the volume of S. [...] One possibility might be to directly study the actual
-    return times to a well-chosen area of phase space of chaotic trajectories,
-    assuming ergodicity, to asses the accessible phase space volume without any
-    knowledge of the regular phase space."
-
-That is what this does.
+Kac's lemma gives the mean return time to a set S in phase space as the ratio
+of the accessible phase-space volume to the volume of S. Measuring the return
+times of chaotic orbits to well-chosen sets therefore gives the accessible
+volume directly, assuming ergodicity, without identifying the regular part of
+phase space. That is what this script does.
 
 Invariant measure of the collision map
 --------------------------------------
@@ -28,9 +21,8 @@ Hence, taking 2E = 1 and substituting w = sin(theta) (so cos(theta) dtheta = dw)
     dmu  =  v(u) ds dw du / Z,        w in (-1, 1),  |u| <= u_max = 1/sqrt(alpha)
     Z    =  L_tot * 2 * I(-u_max, u_max),    I(a,b) = int_a^b sqrt(1 - alpha u^2) du
 
-The manuscript states (Sec. II B) that the map "preserves the extended Liouville
-measure cos(theta) ds dtheta du", i.e. a flat density in u. That is wrong: it
-omits v(u). Fitting rho(u) ~ (1 - alpha u^2)^p to a 6e6-collision orbit gives
+The measure cos(theta) ds dtheta du, with a flat density in u, omits the
+factor v(u). Fitting rho(u) ~ (1 - alpha u^2)^p to a 6e6-collision orbit gives
 p = 0.49-0.64, converging to the predicted p = 1/2, and decisively excludes
 p = 0. See `verify_measure()` below.
 

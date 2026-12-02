@@ -1,12 +1,10 @@
-"""Regenerate the manuscript's inherited figures at print-legible type.
+"""Redraw the paper's earlier figures at print-legible type.
 
 Each figure keeps its source layout, but all fonts are scaled by the factor
 by which LaTeX shrinks it on the page (figure width / rendered width), so
-labels land at ~8.5 pt in print. This implements the R1.10 promise ("all
-figures have been redrawn at larger type") for the figures inherited from the
-submitted version. Outputs are written as <name>_v2.pdf/png; the original
-files are snapshotted first and restored afterwards, so the submitted
-manuscript keeps its original figures byte-for-byte.
+labels land at ~8.5 pt in print. Outputs are written as <name>_v2.pdf/png;
+the original files are snapshotted first and restored afterwards, so they stay
+unchanged.
 
 In-figure suptitles are suppressed (monkey-patch below): they duplicate the
 LaTeX captions and shrink worst of all.

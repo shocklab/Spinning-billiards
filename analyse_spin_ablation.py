@@ -1,9 +1,9 @@
-"""Summarise the spin-ablation sweep and draw the referee-response figure.
+"""Summarise the spin-ablation sweep and draw the ablation figure.
 
 Reads experiment_results/spin_ablation/*.npz (written by compute_spin_ablation.py)
 and answers, for each geometry:
 
-  1. Does spin at flat walls alone suppress chaos?  (referees say it cannot)
+  1. Does spin at flat walls alone suppress chaos?
   2. Does spin at curved walls alone suppress chaos?
   3. Are the two effects additive?
   4. Is any of it robust to the initial-condition sampling (u_max_frac)?

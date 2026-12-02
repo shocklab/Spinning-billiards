@@ -1,6 +1,5 @@
 """Arrival-angle distributions at curved walls, across the ablation modes.
 
-Referee 2 asks for "analysis of any actual change in defocusing or dispersing".
 The per-collision expansion of a dispersing/defocusing wall scales with
 1/cos(theta) at incidence angle theta, so if the flat-wall spin coupling
 suppresses chaos by reshaping the angles at which the particle arrives at the

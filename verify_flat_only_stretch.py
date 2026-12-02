@@ -1,11 +1,9 @@
 """Per-collision stretch of the flat-only ablation variant vs spinless control.
 
-Checks the Sec. VIII sentence about the flat-only stretch. Measured (this
-script + master_ablang lambda values, alpha = 1):
+Compares the per-collision and per-unit-time stretch of the flat-only variant
+(Sec. VIII). Measured (this script + master_ablang lambda values, alpha = 1):
     per collision:  Sinai 0.478,  stadium 0.505
     per unit time:  Sinai 0.407,  stadium 0.425
-The manuscript's 0.43 matches the stadium per-TIME fall, not a per-collision
-fall; the sentence needs relabelling.
 """
 import numpy as np
 from numba import njit, prange

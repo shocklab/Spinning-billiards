@@ -1,6 +1,6 @@
-"""Replot the manuscript's data figures from the HPC master files.
+"""Replot the paper's data figures from the HPC master files.
 
-Final-campaign edition (2026-07-11): masters now hold the 10x datasets
+The masters hold the production datasets
 (1e6 ICs on the 41-alpha grids, 101-alpha FTLE, 7 Sinai radii at 655k ICs,
 65,536-IC spectra, 512-orbit Kac boxes on the 41-alpha grid) plus the
 fine sqrt-ramped alpha grid in (0, 0.05) for the initial-drop knee
@@ -12,7 +12,7 @@ fig8b_universality_collapse_v2, fig14_sinai_R_scan_v2,
 figA_lyapunov_spectrum_v2, figA_kac_fragmentation, fig_island_prediction.
 
 Figures are drawn at their rendered print width with fonts at final size.
-Every number quoted in the revised text is printed by stats().
+stats() prints summary numbers from the master files.
 """
 
 import math
@@ -505,7 +505,7 @@ def stats(abl, arr, geo, rsc, spec_means, kac_est, kac_sem,
     al_r, r_mean, r_sem = rsc
     al_f, f2_mean, f2_sem = f2
 
-    print("\n================ numbers for the revised text ================")
+    print("\n================ summary numbers ================")
 
     i1 = int(np.argmin(np.abs(al_a - 1.0)))
     print("\n--- ablation, alpha = 1 (1e6 ICs) ---")

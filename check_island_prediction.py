@@ -1,6 +1,6 @@
 """Test the elliptic-island prediction against the real stadium dynamics.
 
-Claim (response letter, R1.8): in the rescaled variable u~ = sqrt(alpha)*u the
+Prediction (Sec. VIII D of the paper): in the rescaled variable u~ = sqrt(alpha)*u the
 two-collision map (floor then ceiling) on (vx, u~) is an exact rotation by
 theta(alpha) = 4*arctan(sqrt(alpha)), so for alpha > 0 the marginal
 bouncing-ball family becomes a genuine stability island: vx librates instead of
